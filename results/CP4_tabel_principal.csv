@@ -1,0 +1,5 @@
+Set,silhouette test,±IC95 test,stabilitate (ARI între seed-uri)
+Doar culturi,0.263,0.002,0.987
+Doar climă,0.321,0.005,0.828
+Culturi + climă,0.315,0.0,0.993
+Culturi + climă (blocuri egalizate),0.146,0.0,1.0

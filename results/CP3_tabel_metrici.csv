@@ -1,0 +1,7 @@
+Set,Metodă,Trustworthiness antrenare,±sd seed,Trustworthiness test,±sd seed (test),kNN păstrați (test),Varianță explicată (%),Eroare reconstrucție test (MSE)
+Doar culturi,PCA (2D),0.877,0.0,0.849,0.0,0.368,40.549,0.543
+Doar culturi,UMAP (2D),0.981,0.0,0.909,0.008,0.441,,
+Doar climă,PCA (2D),0.989,0.0,0.981,0.0,0.67,96.917,0.049
+Doar climă,UMAP (2D),0.993,0.0,0.972,0.0,0.567,,
+Culturi + climă (blocuri egalizate),PCA (2D),0.9,0.0,0.883,0.0,0.295,58.954,0.045
+Culturi + climă (blocuri egalizate),UMAP (2D),0.976,0.0,0.894,0.002,0.338,,

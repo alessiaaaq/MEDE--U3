@@ -1,0 +1,19 @@
+Set,Metodă,Subperioadă,n,Trustworthiness,kNN păstrați
+Doar culturi,PCA,1990–2004,620,0.882,0.355
+Doar culturi,PCA,2005–2018,585,0.87,0.329
+Doar culturi,PCA,2019–2025,289,0.849,0.368
+Doar culturi,UMAP,1990–2004,620,0.967,0.607
+Doar culturi,UMAP,2005–2018,585,0.974,0.635
+Doar culturi,UMAP,2019–2025,289,0.914,0.448
+Doar climă,PCA,1990–2004,620,0.99,0.66
+Doar climă,PCA,2005–2018,585,0.985,0.597
+Doar climă,PCA,2019–2025,289,0.981,0.67
+Doar climă,UMAP,1990–2004,620,0.991,0.647
+Doar climă,UMAP,2005–2018,585,0.989,0.635
+Doar climă,UMAP,2019–2025,289,0.972,0.567
+Culturi + climă (blocuri egalizate),PCA,1990–2004,620,0.879,0.256
+Culturi + climă (blocuri egalizate),PCA,2005–2018,585,0.888,0.259
+Culturi + climă (blocuri egalizate),PCA,2019–2025,289,0.883,0.295
+Culturi + climă (blocuri egalizate),UMAP,1990–2004,620,0.964,0.536
+Culturi + climă (blocuri egalizate),UMAP,2005–2018,585,0.961,0.514
+Culturi + climă (blocuri egalizate),UMAP,2019–2025,289,0.896,0.343

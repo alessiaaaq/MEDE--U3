@@ -1,0 +1,6 @@
+"Perechea de partiții (test, k=4)",ARI mediu,±IC95
+Culturi + climă  vs  Doar culturi,0.619,0.006
+Culturi + climă  vs  Doar climă,0.281,0.057
+Doar culturi  vs  Doar climă,0.151,0.045
+Culturi + climă (blocuri egalizate)  vs  Doar culturi,0.479,0.002
+Culturi + climă (blocuri egalizate)  vs  Doar climă,0.314,0.09

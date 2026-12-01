@@ -1,0 +1,18 @@
+Trăsătură,Bloc,Moran I,p
+w_grau,culturi,0.2564,0.005
+w_porumb,culturi,0.3083,0.001
+w_floarea,culturi,0.6191,0.001
+w_orz,culturi,0.3463,0.002
+w_ovaz,culturi,0.4628,0.001
+w_secara,culturi,0.3156,0.003
+w_rapita,culturi,0.5548,0.001
+w_soia,culturi,0.1554,0.022
+w_cartofi_timp,culturi,0.0016,0.249
+w_fasole,culturi,0.4089,0.001
+w_mazare,culturi,0.4237,0.001
+w_sfecla,culturi,0.2154,0.011
+w_orez,culturi,0.1638,0.01
+T_an,climă,0.6342,0.001
+P_an,climă,0.6356,0.001
+T_veg,climă,0.6207,0.001
+P_veg,climă,0.6936,0.001

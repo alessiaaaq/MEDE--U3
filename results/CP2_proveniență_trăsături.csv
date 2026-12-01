@@ -1,0 +1,18 @@
+Trăsătură,Sursă,Definiție,Unitate,Transformare,Scalare
+w_grau,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Grau comun),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_porumb,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Porumb boabe),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_floarea,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Floarea soarelui),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_orz,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Orz),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_ovaz,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Ovaz),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_secara,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Secara),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_rapita,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Rapita),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_soia,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Soia boabe),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_cartofi_timp,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Cartofi timpurii semitimpurii si de vara),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_fasole,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Fasole boabe),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_mazare,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Mazare boabe),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_sfecla,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Sfecla de zahar),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+w_orez,INS TEMPO AGR108A,pondere din suprafața celor 13 culturi (Orez),adimensional (0–1),ha/Σha; lipsă→0 doar în calcul,standardizare (z-score) pe antrenare
+T_an,NASA POWER (MERRA-2),media anuală a temperaturii medii zilnice la 2 m,°C,medie anuală,z-score pe antrenare
+P_an,NASA POWER (MERRA-2),suma anuală a precipitațiilor zilnice,mm,sumă anuală,z-score pe antrenare
+T_veg,NASA POWER (MERRA-2),"temperatura medie, aprilie–septembrie",°C,medie sezonieră,z-score pe antrenare
+P_veg,NASA POWER (MERRA-2),"precipitații cumulate, aprilie–septembrie",mm,sumă sezonieră,z-score pe antrenare

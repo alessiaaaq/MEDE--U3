@@ -1,0 +1,5 @@
+Set,k,Silhouette test,±IC95 (seed-uri),Stabilitate bootstrap (ARI),±IC95 bootstrap
+Doar culturi,4,0.263,0.002,0.868,0.028
+Doar climă,4,0.321,0.005,0.624,0.102
+Culturi + climă,4,0.315,0.0,0.949,0.009
+Culturi + climă (blocuri egalizate),4,0.146,0.0,0.897,0.027

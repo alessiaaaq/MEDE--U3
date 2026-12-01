@@ -1,0 +1,11 @@
+Aspect,Cum a fost tratat
+Unitate de analiză,județ × an: 42 județe (41 + București) × 1990–2025
+Pas de timp,anual (culturi: anual; climă: zilnic → agregat anual și pe sezonul de vegetație apr–sep)
+Aliniere spațială / grid,"fără grid comun: culturi = valori administrative pe județ; climă = punct la reședința județului (proxy, nu medie pe județ); București = două etichete istorice unite"
+Aliniere semantică,chei: județ (fără diacritice) × an; unități: ha → ponderi (0–1); °C; mm
+Agregare temporală,"T_an = medie anuală; P_an = sumă anuală; T_veg, P_veg = medie / sumă apr–sep"
+Interpolare,niciuna
+Goluri — culturi,16.8% celule lipsă în pivot; lipsă → 0 ha DOAR la calculul ponderilor (ipoteză declarată); rânduri cu suma 0 eliminate
+Goluri — climă,"valori lipsă după agregare: {'T_an': 0, 'P_an': 0, 'T_veg': 0, 'P_veg': 0}; rânduri incomplete eliminate prin join"
+Sursa climei,"NASA POWER (MERRA-2), T2M + PRECTOTCORR, zilnic"
+Matricea finală X,1494 observații × 17 trăsături (13 culturi + 4 climă); acoperire 98.8% din județ×an posibile

@@ -1,0 +1,29 @@
+Set,k,silhouette antrenare,silhouette test,±IC95 test,stabilitate (ARI între seed-uri)
+Doar culturi,2,0.209,0.285,0.0,1.0
+Doar culturi,3,0.244,0.29,0.0,1.0
+Doar culturi,4,0.238,0.263,0.002,0.987
+Doar culturi,5,0.223,0.276,0.002,0.917
+Doar culturi,6,0.232,0.264,0.02,0.71
+Doar culturi,7,0.23,0.239,0.03,0.612
+Doar culturi,8,0.236,0.234,0.031,0.635
+Doar climă,2,0.405,0.474,0.0,1.0
+Doar climă,3,0.367,0.39,0.001,0.924
+Doar climă,4,0.345,0.321,0.005,0.828
+Doar climă,5,0.351,0.302,0.007,0.968
+Doar climă,6,0.348,0.232,0.008,0.934
+Doar climă,7,0.34,0.225,0.016,0.864
+Doar climă,8,0.336,0.247,0.006,0.704
+Culturi + climă,2,0.218,0.306,0.0,1.0
+Culturi + climă,3,0.23,0.316,0.001,0.994
+Culturi + climă,4,0.237,0.315,0.0,0.993
+Culturi + climă,5,0.201,0.078,0.005,0.982
+Culturi + climă,6,0.207,0.088,0.011,0.971
+Culturi + climă,7,0.197,0.145,0.038,0.802
+Culturi + climă,8,0.193,0.153,0.028,0.752
+Culturi + climă (blocuri egalizate),2,0.263,0.351,0.0,1.0
+Culturi + climă (blocuri egalizate),3,0.234,0.339,0.002,0.968
+Culturi + climă (blocuri egalizate),4,0.231,0.146,0.0,1.0
+Culturi + climă (blocuri egalizate),5,0.209,0.067,0.006,0.982
+Culturi + climă (blocuri egalizate),6,0.201,0.07,0.024,0.866
+Culturi + climă (blocuri egalizate),7,0.187,0.132,0.006,0.956
+Culturi + climă (blocuri egalizate),8,0.192,0.13,0.015,0.914
