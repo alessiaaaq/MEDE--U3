@@ -1,0 +1,4 @@
+Set,d,Var. PC1 (%),Var. PC1+PC2 (%),k pentru 80%,k pentru 90%,MSE reconstr. antrenare (k90),MSE reconstr. test (k90)
+Doar culturi,13,22.864,40.549,7,9,0.095,0.12
+Doar climă,4,67.771,96.917,2,2,0.031,0.049
+Culturi + climă,17,27.127,44.007,8,10,0.097,0.128
